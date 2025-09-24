@@ -1,0 +1,31 @@
+{
+  "name": "solana-token-listener",
+  "version": "2.0.0",
+  "main": "app.js",
+  "type": "module",
+  "description": "Enterprise-grade Solana token transfer listener",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "solana",
+    "blockchain",
+    "token",
+    "listener",
+    "web3"
+  ],
+  "author": "wajahat-hussain",
+  "license": "ISC",
+  "dependencies": {
+    "@solana/spl-token": "^0.4.14",
+    "@solana/web3.js": "^1.98.4",
+    "dotenv": "^17.2.2"
+  },
+  "devDependencies": {
+    "eslint": "^9.36.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
